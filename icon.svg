@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#A8422D"/>
+  <!-- Sun disc -->
+  <circle cx="348" cy="158" r="44" fill="#F2E7D5" opacity="0.9"/>
+  <!-- Sea base -->
+  <path d="M84 358 Q154 334 224 358 T364 358 T428 350 L428 408 Q428 424 412 424 L100 424 Q84 424 84 408 Z" fill="#1B5E7A"/>
+  <path d="M108 386 Q168 370 228 386 T348 386 T404 380" stroke="#F2E7D5" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.65"/>
+  <!-- Fort rampart -->
+  <path d="M104 350 L104 238 L146 238 L146 206 L178 206 L178 238 L220 238 L220 206 L252 206 L252 238 L294 238 L294 206 L326 206 L326 238 L368 238 L368 206 L400 206 L400 238 L408 238 L408 350 Z" fill="#F7F2EA"/>
+  <!-- Arch gate -->
+  <path d="M222 350 L222 292 Q256 258 290 292 L290 350 Z" fill="#A8422D"/>
+</svg>

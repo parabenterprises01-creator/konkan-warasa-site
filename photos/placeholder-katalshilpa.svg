@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Petroglyph rock carvings on laterite stone placeholder">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECE2D0"/>
+      <stop offset="100%" stop-color="#F7F1E6"/>
+    </linearGradient>
+    <linearGradient id="laterite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B96548"/>
+      <stop offset="100%" stop-color="#8F402B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm Konkan sky -->
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="670" cy="95" r="38" fill="#D99464" opacity="0.45"/>
+
+  <!-- Subtle distant coastal grass ridge -->
+  <path d="M0 175 Q160 140 340 165 T660 150 Q740 145 800 165 L800 220 L0 220 Z" fill="#C9D1BC" opacity="0.7"/>
+
+  <!-- Laterite rock plateau surface -->
+  <path d="M0 215 Q180 182 400 198 T800 190 L800 500 L0 500 Z" fill="url(#laterite)"/>
+  <!-- Lighter top edge highlight on rock -->
+  <path d="M0 215 Q180 182 400 198 T800 190 L800 212 Q600 220 400 218 T0 232 Z" fill="#CE7B5D" opacity="0.65"/>
+
+  <!-- Natural laterite pits / stone texture (subtle) -->
+  <g fill="#6E2E1D" opacity="0.22">
+    <ellipse cx="95" cy="275" rx="14" ry="7"/>
+    <ellipse cx="145" cy="410" rx="18" ry="8"/>
+    <ellipse cx="690" cy="295" rx="16" ry="7"/>
+    <ellipse cx="640" cy="435" rx="22" ry="9"/>
+    <ellipse cx="305" cy="450" rx="12" ry="5"/>
+    <ellipse cx="485" cy="242" rx="10" ry="5"/>
+    <ellipse cx="735" cy="395" rx="11" ry="5"/>
+    <ellipse cx="60" cy="370" rx="9" ry="4"/>
+  </g>
+
+  <!-- Simple carved petroglyph motifs (recessed warm-ochre linework) -->
+  <g stroke="#F3E5CE" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.88">
+    <!-- Left motif: concentric spiral / sun disc -->
+    <circle cx="245" cy="335" r="56" stroke-width="6"/>
+    <circle cx="245" cy="335" r="34" stroke-width="5"/>
+    <circle cx="245" cy="335" r="14" stroke-width="5"/>
+    <line x1="245" y1="258" x2="245" y2="270" stroke-width="5"/>
+    <line x1="245" y1="400" x2="245" y2="412" stroke-width="5"/>
+    <line x1="168" y1="335" x2="180" y2="335" stroke-width="5"/>
+    <line x1="310" y1="335" x2="322" y2="335" stroke-width="5"/>
+
+    <!-- Center-right motif: stylized coastal fish / wave form -->
+    <path d="M385 335 Q445 275 515 335 Q445 395 385 335 Z" stroke-width="6"/>
+    <path d="M515 335 L560 302 L560 368 Z" stroke-width="6"/>
+    <circle cx="428" cy="328" r="4" fill="#F3E5CE"/>
+
+    <!-- Lower right carved wave & chevron lines -->
+    <path d="M390 412 Q425 392 460 412 T530 412 T600 412" stroke-width="5"/>
+    <path d="M180 432 L210 412 L240 432 L270 412 L300 432" stroke-width="4.5" opacity="0.72"/>
+
+    <!-- Small upper diamond carving -->
+    <path d="M605 262 L630 287 L605 312 L580 287 Z" stroke-width="5" opacity="0.78"/>
+    <circle cx="605" cy="287" r="3.5" fill="#F3E5CE" opacity="0.78"/>
+  </g>
+</svg>

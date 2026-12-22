@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "कोकण वारसा - Konkan Heritage",
+  "short_name": "कोकण वारसा",
+  "description": "सिंधुदुर्ग आणि रत्नागिरी जिल्ह्यातील किल्ले आणि कातळशिल्पांची ऑफलाइन मार्गदर्शिका (Parab Enterprises).",
+  "lang": "mr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#A8422D",
+  "background_color": "#F7F2EA",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
